@@ -10,17 +10,18 @@
   <null name="replication_services"/>
   <record name="requires" javaclass="com.wm.util.Values">
     <value name="LowerFSPackage">2.0</value>
+    <value name="GithubPackageDebuglog">1.0</value>
   </record>
   <null name="listACL"/>
   <value name="webappLoad">yes</value>
   <value name="reloadWithDependentPackage">yes</value>
-  <value name="build">5</value>
+  <value name="build">6</value>
   <null name="description"/>
   <value name="created_date">27-12-2027 17:35:07 GMT</value>
   <null name="extendedProperties"/>
   <null name="target_server_version"/>
   <value name="isProjectPackage">true</value>
-  <value name="lastUpdated">2026-12-27T17:40:28.474503687Z</value>
+  <value name="lastUpdated">2026-12-27T17:41:16.81858751Z</value>
   <value name="wmProjectId">fl93abe131853795e747f999</value>
   <value name="creator">Demo User W</value>
 </Values>

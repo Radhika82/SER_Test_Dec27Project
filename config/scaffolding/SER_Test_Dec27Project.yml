@@ -12,14 +12,19 @@ packages:
   gitUrl: https://github.com/ArtiKhareNew
   gitUsername: Radhika82
   gitBranch: main
+- name: GithubPackageDebuglog
+  gitServerName: SRC_RW_SH
+  gitUrl: https://github.com/ArtiKhareNew
+  gitUsername: Radhika82
+  gitBranch: secondbranch/Arti
 configurationVariables:
-  jdbc.SAP TxStore Pool.maxConns: "10"
   jdbc.jdbcTestPool.waitingThread: "0"
+  jdbc.SAP TxStore Pool.maxConns: "10"
   jdbc.jdbcTestPool.minConns: "0"
   jdbc.jdbcTestPool.expireTime: "60000"
   jdbcfunc.SAPTxStore.failFastMode: false
-  jdbc.SAP TxStore Pool.poolThreshold: "0"
   jdbc.jdbcTestPool.snoopparms: ddtdbg.ProtocolTraceEnable=true;ddtdbg.ProtocolTraceMaxline=16;ddtdbg.ProtocolTraceLocation=logs/snoop/jdbcTestPool.log;ddtdbg.ProtocolTraceShowTime=true
+  jdbc.SAP TxStore Pool.poolThreshold: "0"
   jdbc.SAP TxStore Pool.dbURL: jdbc:mysql://localhost:3306/SAPTRANSACTIONSTORE?useSSL=false&characterEncoding=utf-8&autoReconnect=true&maxReconnects=5&sessionVariables=wait_timeout=2147483
   jdbc.jdbcTestPool.userid: root
   jdbc.jdbcTestPool.maxConns: "10"
